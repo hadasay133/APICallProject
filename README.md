@@ -12,6 +12,7 @@ An automated API testing project built with Python and Pytest, designed to valid
 - Local mock server for independent testing.
 - Duplicate request and idempotency validation.
 - Positive and negative API testing.
+- Allure test reports with automatic cleanup before each run.
 
 ## Project Structure
 
@@ -25,6 +26,8 @@ APICallProject/
 │   └── mock_server.py
 ├── tests/
 │   └── test_calls_api.py
+├── allure-results/
+├── allure-report/
 └── README.md
 ```
 
@@ -49,13 +52,31 @@ APICallProject/
 ## Installation
 
 ```bash
-pip install pytest requests
+pip install pytest requests allure-pytest
 ```
+
+**Note:** Allure CLI must also be installed to generate and view reports.
 
 ## Run Tests
 
+Run all tests and automatically clean previous Allure results:
+
 ```bash
-python -m pytest -v
+python -m pytest -v --alluredir=allure-results --clean-alluredir
+```
+
+## Generate Allure Report
+
+Generate a new report, replacing the previous one:
+
+```bash
+allure generate allure-results --clean -o allure-report
+```
+
+Open the report:
+
+```bash
+allure open allure-report
 ```
 
 ## Technologies
@@ -63,5 +84,6 @@ python -m pytest -v
 - Python
 - Pytest
 - Requests
+- Allure Reports
 - Dataclasses
 - Threading / Lock
