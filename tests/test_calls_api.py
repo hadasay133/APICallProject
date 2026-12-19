@@ -9,7 +9,7 @@ import requests
 from api_objects.async_poller import CallStatusPoller
 from api_objects.calls_api import CallsApiObject
 from api_objects.models import CallEventPayload, CreateCallPayload
-from mock_server import LocalMockServer
+from api_objects.mock_server import LocalMockServer
 from api_objects.transport import RequestsHttpTransport
 
 
