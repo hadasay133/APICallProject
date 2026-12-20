@@ -27,8 +27,9 @@ APICallProject/
 ├── tests/
 │   └── test_calls_api.py
 ├── allure-results/
-├── allure-report/
-└── README.md
+├── allure-report
+|── README.md
+└── requirements.txt
 ```
 
 ## API Endpoints
