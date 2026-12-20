@@ -1,0 +1,11 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+idea/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+allure-results/
+allure-report/
